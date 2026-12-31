@@ -13,7 +13,7 @@
   "ratelimits": [
     {
       "name": "STRUCTURE_LIMITER",
-      "namespace_id": "1001",
+      "namespace_id": "31000701",
       "simple": { "limit": 8, "period": 60 }
     }
   ],
